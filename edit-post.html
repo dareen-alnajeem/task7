@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit-post</title>
+</head>
+
+<body>
+    <h2>edit post</h2>
+    <form id="edit-post-form">
+        <label for="title">new title</label>
+        <input type="text" id="title" name="title" required>
+
+        <label for="body">new text</label>
+        <textarea id="body" name="body" rows="5" required></textarea>
+
+        <label for="userId">user</label>
+        <select id="userId" name="userId" required></select>
+
+        <button type="submit">save </button>
+    </form>
+    <script src="./assets/js/edit-post.js"></script>
+</body>
+
+</html>
